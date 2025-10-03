@@ -1,0 +1,15 @@
+.heading{
+    text-align: left;
+    padding: 20px;
+}
+.name{
+    text-align:left
+}
+body{
+    background-color: pink;
+    background-image: url(/bg-intro-desktop\ \(2\).png);
+    
+}
+*{
+    border: radius 0px;;
+}
